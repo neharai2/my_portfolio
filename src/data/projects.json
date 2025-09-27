@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Online Interactive code learning Platform",
+    "imageSrc": "projects/project.png",
+    "description": "Developed a MERN-based learning platform with custom IDE, interactive lessons, responsive UI, and scalable backend, supporting 100+ beginner learners.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Heart Attack Prediction using machine learning",
+    "imageSrc": "projects/project.png",
+    "description": "Developed a heart attack prediction model using supervised machine learning techniques like Decision Tree, Random Forest, and Logistic Regression.",
+    "skills": ["React", "Express" , "Node", "Sass"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Data Lineage Project",
+    "imageSrc": "projects/project.png",
+    "description": "Created end to end flow for visualizing data as it flows from data source to consumption and also shows from where data is coming.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+]

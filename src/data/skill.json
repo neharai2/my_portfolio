@@ -1,0 +1,30 @@
+[
+  {
+    "title": "HTML",
+    "imageSrc": "skillls/html.png"
+  },
+  {
+    "title": "CSS",
+    "imageSrc": "skillls/css1.png"
+  },
+  {
+    "title": "React",
+    "imageSrc": "skillls/react.png"
+  },
+  {
+    "title": "Node",
+    "imageSrc": "skillls/node.png"
+  },
+  {
+    "title": "GraphQL",
+    "imageSrc": "skillls/graphql.png"
+  },
+  {
+    "title": "MongoDB",
+    "imageSrc": "skillls/mongodb.png"
+  },
+  {
+    "title": "Figma",
+    "imageSrc": "skillls/figma.png"
+  }
+]
